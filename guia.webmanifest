@@ -1,0 +1,1 @@
+{"id": "./guia/", "name": "Guia de viatge", "short_name": "Guia", "lang": "ca", "start_url": "./guia/", "scope": "./", "display": "standalone", "background_color": "#f7efdc", "theme_color": "#f7efdc", "icons": [{"src": "icona-guia.png", "sizes": "180x180", "type": "image/png"}, {"src": "icona-guia-512.png", "sizes": "512x512", "type": "image/png"}]}
